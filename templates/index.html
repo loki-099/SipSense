@@ -23,15 +23,18 @@
           <p class="description">One quick note is enough - your feedback helps us serve better coffee next time.</p>
         </div>
 
-        <form class="feedback-form" method="post">
-          <label for="feedback-text">Your feedback</label>
+        <div id="error-message" class="error-message" style="display: none;">
+          <span>Please share your feedback before submitting.</span>
+        </div>
+
+        <form id="todo-form" class="feedback-form">
+          <label for="content">Your feedback</label>
           <textarea
-            id="feedback-text"
-            name="feedback"
+            id="content"
+            name="content"
             rows="8"
             maxlength="280"
             placeholder="Share what you liked, what could improve, or anything we should know..."
-            required
           ></textarea>
 
           <div class="form-footer">
@@ -39,7 +42,15 @@
             <button type="submit" class="submit-btn">Send feedback</button>
           </div>
         </form>
+
+        <div id="success-message" class="success-message" style="display: none;">
+          <div class="success-icon">✓</div>
+          <h3>Thank you!</h3>
+          <p>Your feedback has been received. We'll use it to improve your next visit.</p>
+        </div>
       </section>
     </main>
   </body>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script> 
 </html>

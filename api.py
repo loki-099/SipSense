@@ -11,10 +11,33 @@ app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///database.db'
 db.init_app(app)
 api = Api(app)
 
+class FeedbackResource(Resource):
+  def get(self):
+    if not session.get('username'):
+      return {'message': 'Unauthorized'}, 401
+    feedbacks = Feedback.query.all()
+    return [{'id': f.id, 'content': f.content} for f in feedbacks]
+
+  def post(self):
+    data = request.get_json()
+    content = data.get('content', '').strip() if data else ''
+    if content:
+      new_feedback = Feedback(content=content)
+      db.session.add(new_feedback)
+      db.session.commit()
+      return {'message': 'Feedback submitted successfully'}, 201
+    return {'message': 'Content cannot be empty'}, 400
+  
+api.add_resource(FeedbackResource, '/api/feedback')
+
 # Route for HTML Page
 @app.route('/')
 def home():
   return render_template('index.html')
+
+@app.route('/done')
+def done():
+  return render_template('done.html')
 
 @app.route('/login', methods=['GET', 'POST'])
 def login():
