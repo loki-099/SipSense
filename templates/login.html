@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Owner Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="feedback-card">
+        <div class="brand-bar">
+          <div class="brand-mark">D</div>
+          <div class="brand-copy">
+            <span class="brand-label">Don Macchiatos</span>
+            <span class="brand-subtitle">Owner login</span>
+          </div>
+        </div>
+
+        <div class="feedback-hero">
+          <h1>Admin sign in</h1>
+          <p class="description">Enter your username and password to access the dashboard.</p>
+        </div>
+
+        {% if error %}
+        <div class="alert">{{ error }}</div>
+        {% endif %}
+
+        <form class="feedback-form" method="post" action="{{ url_for('login') }}">
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" autocomplete="username" required>
+
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required>
+
+          <button type="submit" class="submit-btn">Log in</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

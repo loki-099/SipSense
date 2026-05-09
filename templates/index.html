@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Don Macchiatos Feedback</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="feedback-card">
+        <div class="brand-bar">
+          <div class="brand-mark">D</div>
+          <div class="brand-copy">
+            <span class="brand-label">Don Macchiatos</span>
+            <span class="brand-subtitle">Coffee shop feedback</span>
+          </div>
+        </div>
+
+        <div class="feedback-hero">
+          <p class="eyebrow">We value your opinion</p>
+          <h1>Tell us about your visit.</h1>
+          <p class="description">One quick note is enough - your feedback helps us serve better coffee next time.</p>
+        </div>
+
+        <form class="feedback-form" method="post">
+          <label for="feedback-text">Your feedback</label>
+          <textarea
+            id="feedback-text"
+            name="feedback"
+            rows="8"
+            maxlength="280"
+            placeholder="Share what you liked, what could improve, or anything we should know..."
+            required
+          ></textarea>
+
+          <div class="form-footer">
+            <p class="note">280 characters max</p>
+            <button type="submit" class="submit-btn">Send feedback</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
