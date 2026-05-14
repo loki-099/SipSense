@@ -13,9 +13,11 @@ class Users(db.Model):
 class Feedback(db.Model):
   id = db.Column(db.Integer, primary_key=True)
   content = db.Column(db.Text, nullable=False)
-  star_rating = db.Column(db.Integer, nullable=True)
-  is_analyzed = db.Column(db.Boolean, nullable=False, default=False)
-  insight = db.Column(db.Text, nullable=True)
+  # New Fields:
+  rating = db.Column(db.Float)
+  category = db.Column(db.String(100))
+  advice = db.Column(db.Text)
+  is_analyzed = db.Column(db.Boolean, default=False)
   
   def __repr__(self):
     return f"Feedback('{self.content}')"

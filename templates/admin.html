@@ -49,5 +49,88 @@
     </div>
   </body>
 
+  <script>
+    // Feedback data passed from Flask backend
+    const feedbacks = {{ feedbacks | tojson }};
+
+    // Rating to color mapping
+    const ratingColors = {
+      1: '#dc2626', // Red - Critical
+      2: '#ea580c', // Orange - Urgent
+      3: '#eab308', // Amber - Monitor
+      4: '#2563eb', // Blue - Maintain
+      5: '#16a34a'  // Green - Excellence
+    };
+
+    const ratingLabels = {
+      1: 'Critical',
+      2: 'Urgent',
+      3: 'Monitor',
+      4: 'Maintain',
+      5: 'Excellence'
+    };
+
+    // Render feedback cards
+    function renderFeedback() {
+      const fbList = document.getElementById('fb-list');
+      
+      if (!feedbacks || feedbacks.length === 0) {
+        fbList.innerHTML = `
+          <div class="empty-state">
+            <div class="e-icon">☕</div>
+            <p>No feedback yet. Submit some from the customer form!</p>
+          </div>
+        `;
+        return;
+      }
+
+      // Clear empty state and render cards
+      fbList.innerHTML = feedbacks.map(fb => {
+        const rating = fb.rating || 0;
+        const color = ratingColors[Math.round(rating)] || '#999';
+        const label = ratingLabels[Math.round(rating)] || 'Unrated';
+        const stars = '⭐'.repeat(Math.round(rating)) + '☆'.repeat(5 - Math.round(rating));
+        
+        return `
+          <div class="feedback-card" style="border-left: 5px solid ${color}">
+            <div class="card-header">
+              <div class="card-rating" style="background-color: ${color}">
+                <span class="rating-stars">${stars}</span>
+                <span class="rating-label">${label}</span>
+              </div>
+              <div class="card-meta">
+                <span class="category-badge">${fb.category || 'Uncategorized'}</span>
+              </div>
+            </div>
+            <div class="card-content">
+              <p class="feedback-text">${fb.content}</p>
+            </div>
+            <div class="card-advice">
+              <strong>Recommendation:</strong> ${fb.advice || 'Review this feedback manually.'}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Calculate and display statistics
+    function updateStats() {
+      const totalCount = feedbacks.length;
+      const avgRating = feedbacks.length > 0 
+        ? (feedbacks.reduce((sum, fb) => sum + (fb.rating || 0), 0) / feedbacks.length).toFixed(1)
+        : 0;
+      
+      document.getElementById('stat-total').textContent = totalCount;
+      document.getElementById('stat-avg').textContent = totalCount > 0 ? avgRating : '—';
+      document.getElementById('stat-new').textContent = totalCount;
+    }
+
+    // Initialize on page load
+    document.addEventListener('DOMContentLoaded', () => {
+      renderFeedback();
+      updateStats();
+    });
+  </script>
+
   <script src="{{ url_for('static', filename='script.js') }}"></script>
 </html>

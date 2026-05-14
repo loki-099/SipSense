@@ -1,0 +1,127 @@
+{
+    "1_Product": [
+        "Conduct an immediate quality audit of all ingredients and inventory.",
+        "Review preparation protocols with the kitchen and barista team.",
+        "Verify equipment calibration and storage temperatures immediately."
+    ],
+    "1_Service": [
+        "Investigate specific shift logs for behavioral or operational issues.",
+        "Schedule urgent customer service retraining for the involved staff.",
+        "Implement a formal apology or recovery protocol for the affected client."
+    ],
+    "1_Ambiance": [
+        "Perform a deep-clean of the entire facility and restrooms immediately.",
+        "Address urgent maintenance or safety hazards reported in the feedback.",
+        "Audit environmental factors including HVAC, lighting, and odors."
+    ],
+    "1_Value": [
+        "Compare price-to-portion ratios with direct local competitors.",
+        "Review product quality to ensure it justifies the current price point.",
+        "Consider temporary price adjustments or bundle offers to regain trust."
+    ],
+    "1_Manual Review": [
+        "Urgent negative feedback: Requires immediate manager review and response.",
+        "High-priority alert: Contact the customer if possible to resolve the issue.",
+        "Analyze context to determine if this is an isolated incident or a trend."
+    ],
+    "2_Product": [
+        "Monitor taste consistency across different shifts and team members.",
+        "Refresh staff training on standard drink and food recipes.",
+        "Check for recent changes in supplier or raw ingredient quality."
+    ],
+    "2_Service": [
+        "Evaluate speed of service metrics to identify peak-hour bottlenecks.",
+        "Reinforce professional greeting and hospitality standards with the team.",
+        "Observe staff during peak hours to identify friction points in workflow."
+    ],
+    "2_Ambiance": [
+        "Review daily cleaning checklists for thoroughness and frequency.",
+        "Adjust music volume or lighting levels to improve customer comfort.",
+        "Assess seating layout for better flow and reduced perceived crowding."
+    ],
+    "2_Value": [
+        "Identify specific items perceived as overpriced by the customer base.",
+        "Improve product presentation to increase the perceived value of the order.",
+        "Launch a targeted promotion to regain price-sensitive customers."
+    ],
+    "2_Manual Review": [
+        "Poor rating detected: Read full review to identify operational gaps.",
+        "Perform a sentiment check to see if this relates to a specific event.",
+        "Flag for internal discussion during the next management meeting."
+    ],
+    "3_Product": [
+        "Consider menu updates or seasonal items to refresh customer interest.",
+        "Gather internal staff feedback on potential product improvements.",
+        "Compare your menu variety with trending local favorites."
+    ],
+    "3_Service": [
+        "Encourage staff to engage more meaningfully with customers.",
+        "Implement a suggestive selling training module for the service team.",
+        "Review staff-to-customer ratios during these neutral-rated shifts."
+    ],
+    "3_Ambiance": [
+        "Consider minor decor updates to keep the physical space feeling fresh.",
+        "Audit WiFi stability and the availability of power outlets for guests.",
+        "Check for general wear and tear on furniture and store fixtures."
+    ],
+    "3_Value": [
+        "Promote loyalty programs to increase repeat visits and value feel.",
+        "Highlight premium aspects of standard ingredients in your marketing.",
+        "Evaluate if current pricing tiers meet general market expectations."
+    ],
+    "3_Manual Review": [
+        "Average rating: Monitor feedback for recurring neutral sentiment trends.",
+        "Check if this customer is a first-time visitor or a returning guest.",
+        "Note if the feedback mentions any specific missing features."
+    ],
+    "4_Product": [
+        "Ensure high-quality output remains consistent across all daily shifts.",
+        "Document successful recipes as Standard Operating Procedures (SOPs).",
+        "Explore premium or limited-edition versions of this successful product."
+    ],
+    "4_Service": [
+        "Recognize and reward the team for their positive performance.",
+        "Use these positive reviews as training examples for new employees.",
+        "Maintain current hospitality standards and efficient response times."
+    ],
+    "4_Ambiance": [
+        "Maintain current cleanliness standards and environmental settings.",
+        "Capture high-quality photos of the shop layout for social media.",
+        "Note the specific factors that contributed to this positive atmosphere."
+    ],
+    "4_Value": [
+        "Continue current pricing strategy; it aligns well with expectations.",
+        "Monitor ingredient costs to protect current healthy profit margins.",
+        "Gather testimonials on why customers feel the price is worth it."
+    ],
+    "4_Manual Review": [
+        "Positive feedback: Identify specific strengths to reinforce in operations.",
+        "Thank the customer for their feedback to build long-term loyalty.",
+        "Share these positive results during the weekly staff huddle."
+    ],
+    "5_Product": [
+        "Feature this specific product in upcoming marketing advertisements.",
+        "Consider this item for a signature or 'Hero' menu placement.",
+        "Analyze why this product succeeded and replicate its features."
+    ],
+    "5_Service": [
+        "Identify the top-performing staff members for internal recognition.",
+        "Share the specific praise with the team to boost overall morale.",
+        "Use this feedback as a gold-standard benchmark for all service staff."
+    ],
+    "5_Ambiance": [
+        "Leverage the high brand equity of the space for community events.",
+        "Encourage customers to tag the location in their social media posts.",
+        "Preserve the unique elements that created this standout atmosphere."
+    ],
+    "5_Value": [
+        "Use high value-satisfaction reviews to justify premium offerings.",
+        "Identify if demand allows for a slight, justified price increase.",
+        "Reward loyal customers who explicitly appreciate the current value."
+    ],
+    "5_Manual Review": [
+        "Excellent feedback: Share these results with the team for motivation.",
+        "Reach out with a personalized thank-you to cement the relationship.",
+        "Archive this review as a success story for future branding."
+    ]
+}
