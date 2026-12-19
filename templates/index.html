@@ -20,14 +20,14 @@
         <div class="feedback-hero">
           <p class="eyebrow">We value your opinion</p>
           <h1>Tell us about your visit.</h1>
-          <p class="description">One quick note is enough - your feedback helps us serve better coffee next time.</p>
+          <p class="description">One quick note is enough — your feedback helps us brew better every time.</p>
         </div>
 
         <div id="error-message" class="error-message" style="display: none;">
           <span>Please share your feedback before submitting.</span>
         </div>
 
-        <form id="todo-form" class="feedback-form">
+        <form id="todo-form" class="feedback-form" novalidate>
           <label for="content">Your feedback</label>
           <textarea
             id="content"
@@ -38,16 +38,18 @@
           ></textarea>
 
           <div class="form-footer">
-            <p class="note">280 characters max</p>
-            <button type="submit" class="submit-btn">Send feedback</button>
+            <div class="char-count" id="char-count">
+              <span id="char-num">0</span><span>/280</span>
+              <div class="char-progress">
+                <div class="char-progress-fill" id="char-fill" style="width: 0%"></div>
+              </div>
+            </div>
+            <button type="submit" class="submit-btn" id="submit-btn">
+              <span class="spinner"></span>
+              <span class="btn-text">Send feedback</span>
+            </button>
           </div>
         </form>
-
-        <div id="success-message" class="success-message" style="display: none;">
-          <div class="success-icon">✓</div>
-          <h3>Thank you!</h3>
-          <p>Your feedback has been received. We'll use it to improve your next visit.</p>
-        </div>
       </section>
     </main>
   </body>

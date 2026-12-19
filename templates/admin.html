@@ -3,21 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Admin</title>
+    <title>Admin Dashboard — Your Coffee</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
   </head>
   <body>
     <div id="screen-dashboard" class="screen">
       <div class="dash-topbar">
         <div class="dash-brand">
-          <img
-            src="data:image/png;base64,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"
-            class="dash-brand-img"
-            alt="Don Macchiatos logo"
-          />
-          <div class="dash-brand-name"
-            >Your Coffee Shop <span>Owner Dashboard</span></div
-          >
+          <div class="brand-mark">C</div>
+          <div class="dash-brand-name">
+            Your Coffee <span>Owner Dashboard</span>
+          </div>
         </div>
         <a href="{{ url_for('logout') }}" class="logout-btn">Log out</a>
       </div>
@@ -25,23 +21,44 @@
       <div class="dash-body">
         <div class="stats-grid">
           <div class="stat-card">
+            <div class="s-icon">&#128203;</div>
             <div class="s-label">Total reviews</div>
             <div class="s-val" id="stat-total">0</div>
           </div>
           <div class="stat-card">
-            <div class="s-label">Avg. rating</div>
-            <div class="s-val" id="stat-avg">—</div>
+            <div class="s-icon">&#11088;</div>
+            <div class="s-label">Average rating</div>
+            <div class="s-val" id="stat-avg">&mdash;</div>
           </div>
           <div class="stat-card">
+            <div class="s-icon">&#128200;</div>
             <div class="s-label">This session</div>
             <div class="s-val" id="stat-new">0</div>
           </div>
         </div>
 
-        <div class="section-head">Customer feedback</div>
+        <div class="chart-section" id="chart-section" style="display:none">
+          <div class="chart-title">Rating distribution</div>
+          <div id="chart-rows"></div>
+        </div>
+
+        <div class="dash-toolbar">
+          <input type="text" class="search-input" id="search-input" placeholder="Search feedback&hellip;" />
+          <select class="sort-select" id="sort-select">
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+            <option value="rating-desc">Highest rating</option>
+            <option value="rating-asc">Lowest rating</option>
+          </select>
+        </div>
+
+        <div class="section-head">
+          <span>Feedback</span>
+          <span style="font-size:13px;font-weight:500;color:var(--text-muted)" id="fb-count"></span>
+        </div>
         <div class="fb-list" id="fb-list">
           <div class="empty-state">
-            <div class="e-icon">☕</div>
+            <div class="e-icon">&#9749;</div>
             <p>No feedback yet. Submit some from the customer form!</p>
           </div>
         </div>
@@ -50,56 +67,72 @@
   </body>
 
   <script>
-    // Feedback data passed from Flask backend
     const feedbacks = {{ feedbacks | tojson }};
 
-    // Rating to color mapping
-    const ratingColors = {
-      1: '#dc2626', // Red - Critical
-      2: '#ea580c', // Orange - Urgent
-      3: '#eab308', // Amber - Monitor
-      4: '#2563eb', // Blue - Maintain
-      5: '#16a34a'  // Green - Excellence
-    };
+    const ratingColors = { 1: '#e74c3c', 2: '#f39c12', 3: '#f1c40f', 4: '#3498db', 5: '#2ecc71' };
+    const ratingLabels = { 1: 'Critical', 2: 'Urgent', 3: 'Monitor', 4: 'Maintain', 5: 'Excellence' };
 
-    const ratingLabels = {
-      1: 'Critical',
-      2: 'Urgent',
-      3: 'Monitor',
-      4: 'Maintain',
-      5: 'Excellence'
-    };
+    function categoryClass(cat) {
+      if (!cat) return 'manual';
+      const c = cat.toLowerCase();
+      if (c.includes('product')) return 'product';
+      if (c.includes('service')) return 'service';
+      if (c.includes('ambiance')) return 'ambiance';
+      if (c.includes('value')) return 'value';
+      return 'manual';
+    }
 
-    // Render feedback cards
-    function renderFeedback() {
-      const fbList = document.getElementById('fb-list');
-      
-      if (!feedbacks || feedbacks.length === 0) {
-        fbList.innerHTML = `
+    function renderChart(data) {
+      const counts = {1:0,2:0,3:0,4:0,5:0};
+      data.forEach(fb => {
+        const r = Math.round(fb.rating || 0);
+        if (r >= 1 && r <= 5) counts[r]++;
+      });
+      const max = Math.max(...Object.values(counts), 1);
+      const container = document.getElementById('chart-rows');
+      container.innerHTML = [5,4,3,2,1].map(r => {
+        const pct = (counts[r] / max) * 100;
+        return `
+          <div class="chart-row">
+            <div class="chart-label">${'&#9733;'.repeat(r)}${'&#9734;'.repeat(5-r)}</div>
+            <div class="chart-bar-bg">
+              <div class="chart-bar" style="width:${pct}%;background:${ratingColors[r]}">
+                <span class="chart-bar-count">${counts[r]}</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+      document.getElementById('chart-section').style.display = data.length ? '' : 'none';
+    }
+
+    function renderCards(data) {
+      const list = document.getElementById('fb-list');
+      if (!data.length) {
+        list.innerHTML = `
           <div class="empty-state">
-            <div class="e-icon">☕</div>
-            <p>No feedback yet. Submit some from the customer form!</p>
+            <div class="e-icon">&#128269;</div>
+            <p>No feedback matches your filter.</p>
           </div>
         `;
         return;
       }
-
-      // Clear empty state and render cards
-      fbList.innerHTML = feedbacks.map(fb => {
-        const rating = fb.rating || 0;
-        const color = ratingColors[Math.round(rating)] || '#999';
-        const label = ratingLabels[Math.round(rating)] || 'Unrated';
-        const stars = '⭐'.repeat(Math.round(rating)) + '☆'.repeat(5 - Math.round(rating));
-        
+      list.innerHTML = data.map(fb => {
+        const r = Math.round(fb.rating || 0);
+        const color = ratingColors[r] || '#999';
+        const label = ratingLabels[r] || 'Unrated';
+        const stars = '&#9733;'.repeat(r) + '&#9734;'.repeat(5 - r);
+        const cat = categoryClass(fb.category);
         return `
-          <div class="feedback-card" style="border-left: 5px solid ${color}">
+          <div class="feedback-card" style="border-left:4px solid ${color}" data-rating="${r}">
             <div class="card-header">
-              <div class="card-rating" style="background-color: ${color}">
+              <div class="card-rating" style="background:${color}">
                 <span class="rating-stars">${stars}</span>
                 <span class="rating-label">${label}</span>
               </div>
               <div class="card-meta">
-                <span class="category-badge">${fb.category || 'Uncategorized'}</span>
+                <span class="category-badge ${cat}">${fb.category || 'Manual Review'}</span>
+                <span class="fb-timestamp">#${fb.id}</span>
               </div>
             </div>
             <div class="card-content">
@@ -113,24 +146,35 @@
       }).join('');
     }
 
-    // Calculate and display statistics
-    function updateStats() {
-      const totalCount = feedbacks.length;
-      const avgRating = feedbacks.length > 0 
-        ? (feedbacks.reduce((sum, fb) => sum + (fb.rating || 0), 0) / feedbacks.length).toFixed(1)
-        : 0;
-      
-      document.getElementById('stat-total').textContent = totalCount;
-      document.getElementById('stat-avg').textContent = totalCount > 0 ? avgRating : '—';
-      document.getElementById('stat-new').textContent = totalCount;
+    function updateStats(data) {
+      const total = data.length;
+      const avg = total ? (data.reduce((s, fb) => s + (fb.rating || 0), 0) / total).toFixed(1) : 0;
+      document.getElementById('stat-total').textContent = total;
+      document.getElementById('stat-avg').textContent = total ? avg : '—';
+      document.getElementById('stat-new').textContent = total;
+      document.getElementById('fb-count').textContent = `${total} review${total !== 1 ? 's' : ''}`;
     }
 
-    // Initialize on page load
+    let filtered = [...feedbacks];
+
+    function applyFilters() {
+      const query = document.getElementById('search-input').value.toLowerCase();
+      const sort = document.getElementById('sort-select').value;
+      filtered = feedbacks.filter(fb => fb.content.toLowerCase().includes(query));
+      if (sort === 'newest') filtered.sort((a, b) => b.id - a.id);
+      else if (sort === 'oldest') filtered.sort((a, b) => a.id - b.id);
+      else if (sort === 'rating-desc') filtered.sort((a, b) => (b.rating || 0) - (a.rating || 0));
+      else if (sort === 'rating-asc') filtered.sort((a, b) => (a.rating || 0) - (b.rating || 0));
+      renderCards(filtered);
+      updateStats(feedbacks);
+    }
+
+    document.getElementById('search-input').addEventListener('input', applyFilters);
+    document.getElementById('sort-select').addEventListener('change', applyFilters);
+
     document.addEventListener('DOMContentLoaded', () => {
-      renderFeedback();
-      updateStats();
+      renderChart(feedbacks);
+      applyFilters();
     });
   </script>
-
-  <script src="{{ url_for('static', filename='script.js') }}"></script>
 </html>

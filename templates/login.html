@@ -19,23 +19,42 @@
 
         <div class="feedback-hero">
           <h1>Admin sign in</h1>
-          <p class="description">Enter your username and password to access the dashboard.</p>
+          <p class="description">Enter your credentials to access the dashboard.</p>
         </div>
 
         {% if error %}
         <div class="alert">{{ error }}</div>
         {% endif %}
 
-        <form class="feedback-form" method="post" action="{{ url_for('login') }}">
+        <form class="feedback-form" method="post" action="{{ url_for('login') }}" id="login-form">
           <label for="username">Username</label>
           <input id="username" name="username" type="text" autocomplete="username" required>
 
           <label for="password">Password</label>
-          <input id="password" name="password" type="password" autocomplete="current-password" required>
+          <div class="input-wrapper">
+            <input id="password" name="password" type="password" autocomplete="current-password" required>
+            <button type="button" class="password-toggle" id="pw-toggle" aria-label="Toggle password visibility">&#128065;</button>
+          </div>
 
-          <button type="submit" class="submit-btn">Log in</button>
+          <button type="submit" class="submit-btn" id="login-btn">
+            <span class="spinner"></span>
+            <span class="btn-text">Log in</span>
+          </button>
         </form>
       </section>
     </main>
+
+    <script>
+      document.getElementById('pw-toggle').addEventListener('click', function() {
+        const pw = document.getElementById('password');
+        if (pw.type === 'password') { pw.type = 'text'; this.textContent = '\u128065\uFE0E'; }
+        else { pw.type = 'password'; this.textContent = '\u128065'; }
+      });
+
+      document.getElementById('login-form').addEventListener('submit', function() {
+        document.getElementById('login-btn').classList.add('loading');
+        document.getElementById('login-btn').disabled = true;
+      });
+    </script>
   </body>
 </html>

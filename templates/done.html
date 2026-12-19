@@ -3,16 +3,25 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Don Macchiatos Feedback</title>
+    <title>Thank You — Your Coffee</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
   </head>
   <body>
     <main class="page-shell">
       <section class="feedback-card">
-        <div id="success-message" class="success-message">
-          <div class="success-icon">✓</div>
+        <div class="brand-bar">
+          <div class="brand-mark">C</div>
+          <div class="brand-copy">
+            <span class="brand-label">Your Coffee</span>
+            <span class="brand-subtitle">Coffee shop feedback</span>
+          </div>
+        </div>
+
+        <div class="success-message">
+          <div class="success-icon">&#10003;</div>
           <h3>Thank you!</h3>
-          <p>Your feedback has been received. We'll use it to improve your next visit.</p>
+          <p>Your feedback has been received. We'll use it to make your next visit even better.</p>
+          <a href="/" class="link-btn">&#8592; Submit another</a>
         </div>
       </section>
     </main>
