@@ -517,10 +517,11 @@ body {
 }
 
 .chart-label {
-  width: 32px;
+  width: 68px;
   font-size: 12px;
   color: var(--text-muted);
   text-align: right;
+  white-space: nowrap;
   flex-shrink: 0;
 }
 

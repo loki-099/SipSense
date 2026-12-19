@@ -21,6 +21,18 @@ Business owners review everything in an authenticated **Owner Analytics Dashboar
 
 ---
 
+## Screenshots
+
+### Owner Analytics Dashboard
+![SipSense Owner Analytics Dashboard](screenshots/dashboard.png)
+
+### Customer Feedback Portal & Admin Login
+| Customer Feedback Form | Owner Login |
+| :---: | :---: |
+| ![SipSense Customer Feedback Form](screenshots/customer-form.png) | ![SipSense Owner Login](screenshots/login.png) |
+
+---
+
 ## Key Features
 
 ### Customer Feedback Portal
@@ -96,9 +108,13 @@ SipSense/
 │   ├── done.html          # Submission confirmation page
 │   ├── login.html         # Owner authentication page
 │   └── admin.html         # Owner analytics & recommendation dashboard
-└── static/
-    ├── script.js          # Client-side validation, character meter & Fetch submission
-    └── style.css          # Responsive design system and dashboard styling
+├── static/
+│   ├── script.js          # Client-side validation, character meter & Fetch submission
+│   └── style.css          # Responsive design system and dashboard styling
+└── screenshots/
+    ├── dashboard.png      # Owner analytics dashboard preview
+    ├── customer-form.png  # Customer feedback portal preview
+    └── login.png          # Owner login preview
 ```
 
 ---
